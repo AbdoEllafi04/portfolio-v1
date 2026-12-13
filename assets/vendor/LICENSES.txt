@@ -1,0 +1,7 @@
+gsap.min.js, ScrollTrigger.min.js: GSAP 3.13.0
+https://gsap.com
+GreenSock Standard "No Charge" License: https://gsap.com/standard-license
+
+lenis.min.js: Lenis 1.3.26
+https://github.com/darkroomengineering/lenis
+MIT License, Copyright (c) 2024 darkroom.engineering
