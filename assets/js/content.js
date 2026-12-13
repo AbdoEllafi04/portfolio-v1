@@ -144,7 +144,7 @@ window.SITE = {
       roles: [
         {
           title: "Mobile Application Developer",
-          period: "Oct 2026 – Present",
+          period: "Sep 2026 – Present",
           points: [
             "Develop banking and fintech apps for iOS and Android with Flutter and Bloc, covering digital wallets and payments.",
             "Integrate payment gateways and third-party SDKs into production apps.",
